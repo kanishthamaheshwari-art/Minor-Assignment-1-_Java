@@ -1,0 +1,2 @@
+CSE201,maths,2,4,sat 10-12,rohit@gmail.com
+MA105,eee,2,4,tue 10-12,not assigned
